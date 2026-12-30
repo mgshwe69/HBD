@@ -1,6 +1,8 @@
 {
-  "name": "floating-flower-garden",
+  "name": "laxmi-birthday-garden",
   "private": true,
-  "description": "A heart-shaped flower garden at night: flowers blink like fairy lights, butterflies fly above, the camera spirals down, and the flowers float into your photo. By @mg1shwe",
-  "scripts": { "start": "npx --yes serve -l 5173 ." }
+  "description": "Happy Birthday Laxmi – floating flower garden gift",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 ."
+  }
 }
